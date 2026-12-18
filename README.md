@@ -97,3 +97,7 @@ After connecting to WiFi, navigate to `http://<device-ip>/` to access the dashbo
 | ESPNtpClient | NTP time sync |
 | WebSockets | WebSocket support |
 | JPEGDecoder | JPEG image decoding |
+
+## License
+
+[MIT](LICENSE) © 2026 lagerbeer
