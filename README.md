@@ -2,6 +2,8 @@
 
 An ESP32-based LED matrix display for real-time homebrew keg monitoring. Drives a 128×64 RGB HUB75 panel to show keg volumes, temperatures, and pour events sourced via MQTT.
 
+![Keg Monitor web dashboard: keg volumes, keg temperatures, last pour and display controls](docs/dashboard.png)
+
 ## Features
 
 - **Multi-page display** — rotates through keg volumes, temperatures, and custom sensors with smooth slide transitions
